@@ -1,0 +1,4 @@
+Erreur renvoyee par le port 8100 (code 400) :
+h2o.exceptions.H2OResponseError: Server error water.exceptions.H2OKeyNotFoundArgumentException:
+  Error: Object 'StackedEnsemble_AllModels_1_AutoML_1_20261113_120607' not found in function: predict for argument: model
+  Request: POST /4/Predictions/models/StackedEnsemble_AllModels_1_AutoML_1_20261113_120607/frames/Key_Frame__upload_9e1a40ffcc6ad562c87e736f21824cdf.hex

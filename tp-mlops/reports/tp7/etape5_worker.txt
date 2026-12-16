@@ -1,0 +1,16 @@
+Worker 'ProcessWorker 38afd7b9-f5d8-4f74-a7df-d15f4bd22a7f' started!
+11:44:13.387 | INFO    | prefect.flow_runs.worker - Worker 'ProcessWorker 38afd7b9-f5d8-4f74-a7df-d15f4bd22a7f' submitting flow run '2cca865c-50d6-4c51-994e-6b23a009b827'
+11:44:13.550 | INFO    | prefect.flow_runs.worker - Flow run 'alchemical-swallow' submitted to infrastructure
+11:44:15.295 | INFO    | Flow run 'alchemical-swallow' - Running 1 deployment pull step(s)
+11:44:15.305 | INFO    | Flow run 'alchemical-swallow' - Executing deployment step: set_working_directory
+11:44:15.324 | INFO    | Flow run 'alchemical-swallow' - Deployment step 'set_working_directory' completed successfully
+11:44:15.343 | INFO    | Flow run 'alchemical-swallow' - All deployment steps completed successfully
+11:44:17.345 | INFO    | Flow run 'alchemical-swallow' - Beginning flow run 'alchemical-swallow' for flow 'reentrainement-fraude'
+11:44:17.357 | INFO    | Flow run 'alchemical-swallow' - View at http://127.0.0.1:4200/runs/flow-run/2cca865c-50d6-4c51-994e-6b23a009b827
+11:44:27.199 | INFO    | Task run 'rejouer_pipeline-e2b' - Finished in state Completed()
+11:44:27.213 | INFO    | Task run 'lire_metriques-e10' - Finished in state Completed()
+11:44:27.227 | INFO    | Task run 'valider-2d4' - F1 0.8636 >= 0.82 : modele accepte
+11:44:27.233 | INFO    | Task run 'valider-2d4' - Finished in state Completed()
+11:44:27.244 | INFO    | Task run 'notifier-4fa' - NOTIFICATION equipe : nouveau modele F1=0.8636
+11:44:27.250 | INFO    | Task run 'notifier-4fa' - Finished in state Completed()
+11:44:27.454 | INFO    | Flow run 'alchemical-swallow' - Finished in state Completed()

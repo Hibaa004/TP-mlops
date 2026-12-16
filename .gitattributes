@@ -1,0 +1,10 @@
+*.pdf binary
+*.pptx binary
+*.docx binary
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.pkl binary
+*.pkcls binary
+*.joblib binary
+*.ows text eol=lf

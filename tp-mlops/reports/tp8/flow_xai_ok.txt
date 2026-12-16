@@ -1,0 +1,7 @@
+19:12:04.220 | INFO    | Flow run 'busy-pigeon' - Beginning flow run 'busy-pigeon' for flow 'controle-explicabilite'
+19:12:04.241 | INFO    | Flow run 'busy-pigeon' - View at http://127.0.0.1:4200/runs/flow-run/da97f61c-b70a-4718-bc47-d38a537653cc
+19:12:05.111 | INFO    | Task run 'expliquer-43a' - Finished in state Completed()
+19:12:05.127 | INFO    | Task run 'controler-15c' - importances : montant 0.586, freq_24h 0.283, anciennete 0.264, nuit 0.194
+19:12:05.127 | INFO    | Task run 'controler-15c' - explications plausibles : montant en tete (44%)
+19:12:05.127 | INFO    | Task run 'controler-15c' - Finished in state Completed()
+19:12:05.248 | INFO    | Flow run 'busy-pigeon' - Finished in state Completed()

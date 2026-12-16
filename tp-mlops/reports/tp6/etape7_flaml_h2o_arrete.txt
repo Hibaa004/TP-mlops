@@ -1,0 +1,4 @@
+== H2O ARRETE : appel du port 8101 (FLAML)
+reponse : 200 {'predictions': [1]}
+mediane 22.1 ms
+p95     45.5 ms

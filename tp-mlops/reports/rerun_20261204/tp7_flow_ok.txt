@@ -1,0 +1,19 @@
+11:01:30.968 | INFO    | Flow run 'papaya-bullfinch' - Beginning flow run 'papaya-bullfinch' for flow 'reentrainement-fraude'
+11:01:30.977 | INFO    | Flow run 'papaya-bullfinch' - View at http://127.0.0.1:4200/runs/flow-run/578a2405-01be-4103-9942-3a0e8b3cd41b
+11:01:42.648 | INFO    | Task run 'rejouer_pipeline-8ac' - 'data\transactions.csv.dvc' didn't change, skipping
+Stage 'preparer' didn't change, skipping
+Stage 'entrainer' didn't change, skipping
+Stage 'evaluer' didn't change, skipping
+Data and pipelines are up to date.
+
+11:01:42.649 | INFO    | Task run 'rejouer_pipeline-8ac' - Finished in state Completed()
+11:01:42.680 | INFO    | Task run 'lire_metriques-831' - Finished in state Completed()
+11:01:42.686 | INFO    | Task run 'valider-e26' - F1 0.8636 >= 0.82 : modele accepte
+11:01:42.693 | INFO    | Task run 'valider-e26' - Finished in state Completed()
+11:01:43.890 | INFO    | Task run 'expliquer-a5f' - Finished in state Completed()
+11:01:43.902 | INFO    | Task run 'controler-9a0' - importances : montant 0.586, freq_24h 0.283, anciennete 0.264, nuit 0.194
+11:01:43.902 | INFO    | Task run 'controler-9a0' - explications plausibles : montant en tete (44%)
+11:01:43.906 | INFO    | Task run 'controler-9a0' - Finished in state Completed()
+11:01:43.916 | INFO    | Task run 'notifier-7b7' - NOTIFICATION equipe : nouveau modele F1=0.8636
+11:01:43.916 | INFO    | Task run 'notifier-7b7' - Finished in state Completed()
+11:01:44.987 | INFO    | Flow run 'papaya-bullfinch' - Finished in state Completed()

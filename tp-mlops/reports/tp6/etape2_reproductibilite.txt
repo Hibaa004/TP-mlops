@@ -1,0 +1,12 @@
+== nouvelle execution de la meme recherche (seed=42, max_models=10) sur un serveur H2O redemarre
+projet AutoML : AutoML_1_20261113_112635
+                                               model_id      auc  logloss
+   StackedEnsemble_AllModels_1_AutoML_1_20261113_112635 0.987008 0.092551
+StackedEnsemble_BestOfFamily_1_AutoML_1_20261113_112635 0.986746 0.093142
+                         GBM_1_AutoML_1_20261113_112635 0.985618 0.098490
+            GBM_grid_1_AutoML_1_20261113_112635_model_1 0.985053 0.104387
+            GBM_grid_1_AutoML_1_20261113_112635_model_2 0.984788 0.103303
+                         GBM_5_AutoML_1_20261113_112635 0.982345 0.111195
+                         GBM_2_AutoML_1_20261113_112635 0.981853 0.111569
+                         GBM_3_AutoML_1_20261113_112635 0.981419 0.114050
+modele retenu : StackedEnsemble_AllModels_1_AutoML_1_20261113_112635 | F1 test = 0.8623

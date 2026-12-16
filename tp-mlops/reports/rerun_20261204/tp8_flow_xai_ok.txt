@@ -1,0 +1,7 @@
+11:07:10.684 | INFO    | Flow run 'indigo-dragon' - Beginning flow run 'indigo-dragon' for flow 'controle-explicabilite'
+11:07:10.698 | INFO    | Flow run 'indigo-dragon' - View at http://127.0.0.1:4200/runs/flow-run/ad5a7286-e6a9-4e0d-8ed7-79f54eeb5759
+11:07:11.922 | INFO    | Task run 'expliquer-d53' - Finished in state Completed()
+11:07:11.928 | INFO    | Task run 'controler-645' - importances : montant 0.586, freq_24h 0.283, anciennete 0.264, nuit 0.194
+11:07:11.939 | INFO    | Task run 'controler-645' - explications plausibles : montant en tete (44%)
+11:07:11.944 | INFO    | Task run 'controler-645' - Finished in state Completed()
+11:07:12.705 | INFO    | Flow run 'indigo-dragon' - Finished in state Completed()

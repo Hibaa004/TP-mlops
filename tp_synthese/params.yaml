@@ -1,0 +1,14 @@
+data:
+  raw_path: data/brut/medicaments_cnops.xlsx
+  train_path: data/prepare/train.csv
+  test_path: data/prepare/test.csv
+  test_size: 0.25
+  seed: 42
+model:
+  algorithm: hgb # tester ensuite : logreg
+  hyperparams:
+    logreg: { C: 1.0 }
+    hgb: { max_iter: 50, random_state: 42 }
+    gb: { n_estimators: 100, random_state: 42 }
+validation:
+  min_f1: 0.75

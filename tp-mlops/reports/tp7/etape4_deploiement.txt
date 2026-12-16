@@ -1,0 +1,38 @@
+﻿Created work pool 'pool-tp'!
+
+To start a worker for this work pool, run:
+
+        prefect worker start --pool pool-tp
+
+└── UUID: 7d4dfa38-b212-4a3c-8f9e-f97e2671c3c3
+└── Type: process
+└── Description: None
+└── Status: Not ready
+└── URL: http://127.0.0.1:4200/work-pools/work-pool/pool-tp
+
+Unable to read the specified config file. Reason: [Errno 2] No such file or 
+directory: 'prefect.yaml'. Skipping.
+Your Prefect workers will attempt to load your flow from: 
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION 
+INTELLIGENTES\tp-mlops\flow_mlops.py. To see more options for managing your 
+flow's code, run:
+
+        $ prefect init
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Deployment 'reentrainement-fraude/hebdomadaire' successfully created with   │
+│ id '07d2bf88-e861-4a53-a9b8-5377b916fd81'.                                  │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+View Deployment in UI: http://127.0.0.1:4200/deployments/deployment/07d2bf88-e861-4a53-a9b8-5377b916fd81
+
+
+To execute flow runs from these deployments, start a worker in a separate 
+terminal that pulls work from the 'pool-tp' work pool:
+
+        $ prefect worker start --pool 'pool-tp'
+
+To schedule a run for this deployment, use the following command:
+
+        $ prefect deployment run 'reentrainement-fraude/hebdomadaire'
+

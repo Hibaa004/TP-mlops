@@ -1,0 +1,42 @@
+=== LEADERBOARD complet : 12 modeles
+                                               model_id      auc  logloss    aucpr  mean_per_class_error
+   StackedEnsemble_AllModels_1_AutoML_1_20261113_112635 0.987008 0.092551 0.913868              0.077936
+StackedEnsemble_BestOfFamily_1_AutoML_1_20261113_112635 0.986746 0.093142 0.913298              0.087852
+                         GBM_1_AutoML_1_20261113_112635 0.985618 0.098490 0.908326              0.100471
+            GBM_grid_1_AutoML_1_20261113_112635_model_1 0.985053 0.104387 0.901469              0.101020
+            GBM_grid_1_AutoML_1_20261113_112635_model_2 0.984788 0.103303 0.902101              0.096218
+                         GBM_5_AutoML_1_20261113_112635 0.982345 0.111195 0.886914              0.104832
+                         GBM_2_AutoML_1_20261113_112635 0.981853 0.111569 0.883747              0.127011
+                         GBM_3_AutoML_1_20261113_112635 0.981419 0.114050 0.879986              0.103939
+                         GBM_4_AutoML_1_20261113_112635 0.980566 0.114920 0.882074              0.121510
+                         GLM_1_AutoML_1_20261113_112635 0.978213 0.126460 0.845166              0.111810
+                         XRT_1_AutoML_1_20261113_112635 0.977774 0.123593 0.858080              0.103595
+                         DRF_1_AutoML_1_20261113_112635 0.976782 0.162971 0.878640              0.101936
+
+=== EVENT LOG (extraits)
+ - 5-fold cross-validation will be used.
+ - Build control seed: 42
+ - AutoML: hit the max_models limit; skipping DeepLearning grid_1
+ - AutoML: hit the max_models limit; skipping DeepLearning grid_2
+ - AutoML: hit the max_models limit; skipping DeepLearning grid_3
+ - AutoML: hit the max_models limit; skipping completion resume_best_grids
+ - AutoML: hit the max_models limit; skipping GBM lr_annealing
+ - No base models, due to timeouts or the exclude_algos option. Skipping StackedEnsemble 'monotonic'.
+
+=== Meilleur modele simple : GBM_1_AutoML_1_20261113_112635
+--- VARIABLE IMPORTANCES
+  montant      scaled=1.0000  pct=0.4953
+  freq_24h     scaled=0.3991  pct=0.1977
+  anciennete   scaled=0.3405  pct=0.1686
+  nuit         scaled=0.2793  pct=0.1384
+--- AUC train = 0.996472 | AUC validation croisee = 0.985618
+--- Matrice de confusion TRAINING METRICS
+           0     1  Error           Rate
+    0 3266.0  50.0 0.0151  (50.0/3316.0)
+    1   24.0 410.0 0.0553   (24.0/434.0)
+Total 3290.0 460.0 0.0197  (74.0/3750.0)
+--- Matrice de confusion CROSS VALIDATION METRICS
+           0     1  Error            Rate
+    0 3238.0  78.0 0.0235   (78.0/3316.0)
+    1   77.0 357.0 0.1774    (77.0/434.0)
+Total 3315.0 435.0 0.0413  (155.0/3750.0)

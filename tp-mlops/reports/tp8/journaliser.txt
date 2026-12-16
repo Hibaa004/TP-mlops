@@ -1,0 +1,7 @@
+2026/12/02 19:11:08 INFO mlflow.agent.hint: Load the `instrumenting-with-mlflow-tracing` skill at C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\mlflow\assistant\skills\instrumenting-with-mlflow-tracing\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 19:11:08 INFO mlflow.tracking.fluent: Experiment with name 'tp8-explicabilite' does not exist. Creating a new experiment.
+🏃 View run xai-foret-v1 at: http://127.0.0.1:5000/#/experiments/6/runs/ba9cc23103e047b98b561471a363bc63
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/6
+explications et fiche modele journalisees
+ba9cc23103e047b98b561471a363bc63 {'f1': 0.8636, 'ecart_fausses_alertes': 0.0105} a valider par le metier
+['MODEL_CARD.md', 'explications'] ['explications/monotonie.png', 'explications/pdp_ice.png', 'explications/shap_benali.png', 'explications/shap_global.png', 'explications/shap_montant.png']

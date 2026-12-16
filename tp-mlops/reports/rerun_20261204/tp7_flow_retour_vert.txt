@@ -1,0 +1,30 @@
+11:02:05.011 | INFO    | Flow run 'happy-nautilus' - Beginning flow run 'happy-nautilus' for flow 'reentrainement-fraude'
+11:02:05.036 | INFO    | Flow run 'happy-nautilus' - View at http://127.0.0.1:4200/runs/flow-run/af66b95b-6b98-4c8c-9b31-db319e51d7e6
+11:02:15.066 | INFO    | Task run 'rejouer_pipeline-62d' - 'data\transactions.csv.dvc' didn't change, skipping
+Stage 'preparer' didn't change, skipping
+Stage 'entrainer' is cached - skipping run, checking out outputs
+Updating lock file 'dvc.lock'
+
+Stage 'evaluer' is cached - skipping run, checking out outputs
+Updating lock file 'dvc.lock'
+
+To track the changes with git, run:
+
+        git add dvc.lock
+
+To enable auto staging, run:
+
+        dvc config core.autostage true
+Use `dvc push` to send your updates to remote storage.
+
+11:02:15.075 | INFO    | Task run 'rejouer_pipeline-62d' - Finished in state Completed()
+11:02:15.091 | INFO    | Task run 'lire_metriques-689' - Finished in state Completed()
+11:02:15.101 | INFO    | Task run 'valider-3d2' - F1 0.8636 >= 0.82 : modele accepte
+11:02:15.105 | INFO    | Task run 'valider-3d2' - Finished in state Completed()
+11:02:16.492 | INFO    | Task run 'expliquer-b2f' - Finished in state Completed()
+11:02:16.502 | INFO    | Task run 'controler-d2b' - importances : montant 0.586, freq_24h 0.283, anciennete 0.264, nuit 0.194
+11:02:16.505 | INFO    | Task run 'controler-d2b' - explications plausibles : montant en tete (44%)
+11:02:16.509 | INFO    | Task run 'controler-d2b' - Finished in state Completed()
+11:02:16.516 | INFO    | Task run 'notifier-e2f' - NOTIFICATION equipe : nouveau modele F1=0.8636
+11:02:16.520 | INFO    | Task run 'notifier-e2f' - Finished in state Completed()
+11:02:17.055 | INFO    | Flow run 'happy-nautilus' - Finished in state Completed()

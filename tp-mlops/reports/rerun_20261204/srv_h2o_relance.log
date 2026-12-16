@@ -1,0 +1,273 @@
+11:00:48.513 [main] WARN  hex.tree.xgboost.XGBoostExtension - Cannot initialize XGBoost backend! Xgboost (enabled GPUs) needs: 
+  - CUDA 8.0
+XGboost (minimal version) needs: 
+  - GCC 4.7+
+Apple silicon is not supported yet
+For more details, run in debug mode: `java -Dlog4j.configuration=file:///tmp/log4j.properties -jar h2o.jar`
+
+11:00:48.778 [main] INFO  org.eclipse.jetty.util.log - Logging initialized @699ms to org.eclipse.jetty.util.log.Slf4jLog
+11:00:48.823 [main] INFO  org.eclipse.jetty.server.Server - jetty-9.4.57.v20241219; built: 2025-01-08T21:24:30.412Z; git: df524e6b29271c2e09ba9aea83c18dc9db464a31; jvm 17.0.21+9
+11:00:48.851 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@71b3bc45{/,null,AVAILABLE}
+11:00:48.945 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@59b38691{HTTP/1.1, (http/1.1)}{0.0.0.0:54321}
+11:00:48.945 [main] INFO  org.eclipse.jetty.server.Server - Started @869ms
+2026-12-04T11:00:49.033975700Z main INFO Starting configuration org.apache.logging.log4j.core.config.builder.impl.BuiltConfiguration@3bffddff...
+2026-12-04T11:00:49.033975700Z main INFO Configuration org.apache.logging.log4j.core.config.builder.impl.BuiltConfiguration@3bffddff started.
+2026-12-04T11:00:49.033975700Z main INFO Stopping configuration XmlConfiguration[location=jar:file:/C:/Users/Hiba/Desktop/5IASD/DEPLOIEMENT%20D'APPLICATION%20INTELLIGENTES/tp-mlops/.venv/Lib/site-packages/h2o/backend/bin/h2o.jar!/log4j2.xml, lastModified=1970-01-01T00:00:00Z]...
+2026-12-04T11:00:49.033975700Z main INFO Configuration XmlConfiguration[location=jar:file:/C:/Users/Hiba/Desktop/5IASD/DEPLOIEMENT%20D'APPLICATION%20INTELLIGENTES/tp-mlops/.venv/Lib/site-packages/h2o/backend/bin/h2o.jar!/log4j2.xml, lastModified=1970-01-01T00:00:00Z] stopped.
+12-04 11:00:49.033 127.0.0.1:54321       12896        main  INFO water.default: ----- H2O started  -----
+12-04 11:00:49.033 127.0.0.1:54321       12896        main  INFO water.default: Build git branch: rel-3.46.0
+12-04 11:00:49.033 127.0.0.1:54321       12896        main  INFO water.default: Build git hash: c91838115bfadcdd79158d16c76fb6cf983157bd
+12-04 11:00:49.033 127.0.0.1:54321       12896        main  INFO water.default: Build git describe: gha-3.46.0.11-25-gc91838115b
+12-04 11:00:49.033 127.0.0.1:54321       12896        main  INFO water.default: Build project version: 3.46.0.12
+12-04 11:00:49.033 127.0.0.1:54321       12896        main  INFO water.default: Build age: 3 months and 22 days
+12-04 11:00:49.033 127.0.0.1:54321       12896        main  INFO water.default: Built by: 'root'
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Built on: '2026-08-11 13:53:15'
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  WARN water.default: 
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  WARN water.default: *** Your H2O version is over 100 days old. Please download the latest version from: https://h2o-release.s3.amazonaws.com/h2o/latest_stable.html ***
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  WARN water.default: 
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Found H2O Core extensions: [KrbStandalone, Infogram]
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Processed H2O arguments: [-port, 54321, -ip, 127.0.0.1]
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Java availableProcessors: 12
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Java heap totalMemory: 252,0 MB
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Java heap maxMemory: 3,92 GB
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Java version: Java 17.0.21 (from Eclipse Adoptium)
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: JVM launch parameters: []
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: JVM process id: 12896@DESKTOP-HH5QOB4
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: OS version: Windows 11 10.0 (amd64)
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Machine physical memory: 15,69 GB
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Machine locale: fr_FR
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  WARN water.default: SECURITY_WARNING: web_ip is not specified. H2O Rest API is listening on all available interfaces.
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: X-h2o-cluster-id: 1796382048210
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: User name: 'Hiba'
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: IPv6 stack selected: false
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: lo (Software Loopback Interface 1), 127.0.0.1
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: lo (Software Loopback Interface 1), 0:0:0:0:0:0:0:1
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth0 (WAN Miniport (IPv6))
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:net0 (Microsoft 6to4 Adapter)
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:net1 (WAN Miniport (PPTP))
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth1 (WAN Miniport (IP))
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth2 (VMware Virtual Ethernet Adapter for VMnet12), 192.168.50.1
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth2 (VMware Virtual Ethernet Adapter for VMnet12), fe80:0:0:0:5f73:f9d6:3d7b:cf03%eth2
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:net2 (Microsoft IP-HTTPS Platform Adapter)
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth3 (VMware Virtual Ethernet Adapter for VMnet8), 192.168.174.1
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth3 (VMware Virtual Ethernet Adapter for VMnet8), fe80:0:0:0:1dbc:b980:62f8:2f1c%eth3
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth4 (Intel(R) Ethernet Connection (16) I219-LM)
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: wlan0 (Intel(R) Wi-Fi 6E AX211 160MHz), 172.22.50.40
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: wlan0 (Intel(R) Wi-Fi 6E AX211 160MHz), fe80:0:0:0:71f3:5106:95b6:632e%wlan0
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan1 (Microsoft Wi-Fi Direct Virtual Adapter #2)
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:net3 (Microsoft Teredo Tunneling Adapter)
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth5 (Microsoft Kernel Debug Network Adapter)
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth6 (VMware Virtual Ethernet Adapter for VMnet11), 192.168.47.1
+12-04 11:00:49.039 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth6 (VMware Virtual Ethernet Adapter for VMnet11), fe80:0:0:0:a187:ceb3:cbda:4599%eth6
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:net4 (WAN Miniport (SSTP))
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:net5 (WAN Miniport (IKEv2))
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth7 (VMware Virtual Ethernet Adapter for VMnet10), 192.168.75.1
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth7 (VMware Virtual Ethernet Adapter for VMnet10), fe80:0:0:0:3b7a:865:dda4:665%eth7
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:net6 (WAN Miniport (L2TP))
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan2 (Microsoft Wi-Fi Direct Virtual Adapter)
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:ppp0 (WAN Miniport (PPPOE))
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth8 (WAN Miniport (Network Monitor))
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth9 (VMware Virtual Ethernet Adapter for VMnet1), 192.168.157.1
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth9 (VMware Virtual Ethernet Adapter for VMnet1), fe80:0:0:0:ff6c:be57:5915:f1bc%eth9
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth10 (Bluetooth Device (Personal Area Network))
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth11 (Intel(R) Ethernet Connection (16) I219-LM-WFP Native MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.043 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth12 (Hyper-V Virtual Switch Extension Adapter-Hyper-V Virtual Switch Extension Filter-0000)
+12-04 11:00:49.044 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth13 (Intel(R) Ethernet Connection (16) I219-LM-WFP 802.3 MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.044 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan3 (Intel(R) Wi-Fi 6E AX211 160MHz-WFP Native MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.044 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan4 (Intel(R) Wi-Fi 6E AX211 160MHz-Virtual WiFi Filter Driver-0000)
+12-04 11:00:49.044 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan5 (Intel(R) Wi-Fi 6E AX211 160MHz-Native WiFi Filter Driver-0000)
+12-04 11:00:49.044 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan6 (Intel(R) Wi-Fi 6E AX211 160MHz-QoS Packet Scheduler-0000)
+12-04 11:00:49.044 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan7 (Intel(R) Wi-Fi 6E AX211 160MHz-WFP 802.3 MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.044 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth14 (Hyper-V Virtual Switch Extension Adapter-Virtual Filtering Platform VMSwitch Extension-0000)
+12-04 11:00:49.044 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan8 (Microsoft Wi-Fi Direct Virtual Adapter #2-WFP Native MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan9 (Microsoft Wi-Fi Direct Virtual Adapter-WFP Native MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan10 (Microsoft Wi-Fi Direct Virtual Adapter-Native WiFi Filter Driver-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan11 (Microsoft Wi-Fi Direct Virtual Adapter-QoS Packet Scheduler-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth15 (Hyper-V Virtual Ethernet Adapter-WFP Native MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth16 (Hyper-V Virtual Ethernet Adapter-QoS Packet Scheduler-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth17 (Hyper-V Virtual Switch Extension Adapter)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth18 (WAN Miniport (IP)-WFP Native MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth19 (WAN Miniport (IP)-QoS Packet Scheduler-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth20 (WAN Miniport (IPv6)-WFP Native MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth21 (WAN Miniport (IPv6)-QoS Packet Scheduler-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth22 (WAN Miniport (Network Monitor)-WFP Native MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth23 (WAN Miniport (Network Monitor)-QoS Packet Scheduler-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:eth24 (Hyper-V Virtual Ethernet Adapter-WFP 802.3 MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan12 (Microsoft Wi-Fi Direct Virtual Adapter-WFP 802.3 MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth25 (Hyper-V Virtual Ethernet Adapter), 172.31.208.1
+12-04 11:00:49.045 127.0.0.1:54321       12896        main  INFO water.default: Possible IP Address: eth25 (Hyper-V Virtual Ethernet Adapter), fe80:0:0:0:a64b:bf43:e275:9ec2%eth25
+12-04 11:00:49.046 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan13 (Microsoft Wi-Fi Direct Virtual Adapter #2-Native WiFi Filter Driver-0000)
+12-04 11:00:49.046 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan14 (Microsoft Wi-Fi Direct Virtual Adapter #2-QoS Packet Scheduler-0000)
+12-04 11:00:49.046 127.0.0.1:54321       12896        main  INFO water.default: Network interface is down: name:wlan15 (Microsoft Wi-Fi Direct Virtual Adapter #2-WFP 802.3 MAC Layer LightWeight Filter-0000)
+12-04 11:00:49.046 127.0.0.1:54321       12896        main  INFO water.default: H2O node running in unencrypted mode.
+12-04 11:00:49.047 127.0.0.1:54321       12896        main  INFO water.default: Internal communication uses port: 54322
+12-04 11:00:49.047 127.0.0.1:54321       12896        main  INFO water.default: Listening for HTTP and REST traffic on http://127.0.0.1:54321/
+12-04 11:00:49.060 127.0.0.1:54321       12896        main  INFO water.default: H2O cloud name: 'Hiba' on /127.0.0.1:54321, discovery address /225.34.81.32:57634
+12-04 11:00:49.060 127.0.0.1:54321       12896        main  INFO water.default: If you have trouble connecting, try SSH tunneling from your local machine (e.g., via port 55555):
+12-04 11:00:49.060 127.0.0.1:54321       12896        main  INFO water.default:   1. Open a terminal and run 'ssh -L 55555:localhost:54321 Hiba@127.0.0.1'
+12-04 11:00:49.060 127.0.0.1:54321       12896        main  INFO water.default:   2. Point your browser to http://localhost:55555
+12-04 11:00:49.559 127.0.0.1:54321       12896        main  INFO water.default: Using HDFS configuration from C:/hadoop/conf
+12-04 11:00:49.606 127.0.0.1:54321       12896        main  WARN org.apache.hadoop.util.Shell: Did not find winutils.exe: {}
+java.io.FileNotFoundException: Hadoop bin directory does not exist: C:\hadoop\bin -see https://wiki.apache.org/hadoop/WindowsProblems
+	at org.apache.hadoop.util.Shell.getQualifiedBinInner(Shell.java:660)
+	at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:644)
+	at org.apache.hadoop.util.Shell.<clinit>(Shell.java:741)
+	at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:79)
+	at org.apache.hadoop.conf.Configuration.getStringCollection(Configuration.java:2268)
+	at water.persist.PersistHdfs.injectS3ASecurityCredentialProviders(PersistHdfs.java:94)
+	at water.persist.PersistHdfs.<clinit>(PersistHdfs.java:80)
+	at hex.security.KerberosExtension.onLocalNodeStarted(KerberosExtension.java:60)
+	at water.H2O.main(H2O.java:2446)
+	at water.H2OStarter.start(H2OStarter.java:23)
+	at water.H2OStarter.start(H2OStarter.java:58)
+	at water.H2OApp.main(H2OApp.java:12)
+12-04 11:00:49.606 127.0.0.1:54321       12896        main  INFO water.default: Kerberos not configured
+12-04 11:00:49.606 127.0.0.1:54321       12896        main  INFO water.default: Log dir: '\tmp\h2o-Hiba\h2ologs'
+12-04 11:00:49.606 127.0.0.1:54321       12896        main  INFO water.default: Cur dir: 'C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION INTELLIGENTES\tp-mlops'
+12-04 11:00:49.617 127.0.0.1:54321       12896        main  INFO water.default: Subsystem for distributed import from HTTP/HTTPS successfully initialized
+12-04 11:00:49.617 127.0.0.1:54321       12896        main  INFO water.default: HDFS subsystem successfully initialized
+12-04 11:00:49.618 127.0.0.1:54321       12896        main  INFO water.default: S3 subsystem successfully initialized
+12-04 11:00:49.626 127.0.0.1:54321       12896        main  INFO water.default: GCS subsystem successfully initialized
+12-04 11:00:49.626 127.0.0.1:54321       12896        main  INFO water.default: Drive subsystem not available
+12-04 11:00:49.626 127.0.0.1:54321       12896        main  INFO water.default: Flow dir: 'C:/Users/Hiba/h2oflows'
+12-04 11:00:49.634 127.0.0.1:54321       12896        main  INFO water.default: Cloud of size 1 formed [/127.0.0.1:54321]
+12-04 11:00:49.643 127.0.0.1:54321       12896        main  INFO water.default: Registered parsers: [GUESS, ARFF, XLS, SVMLight, AVRO, PARQUET, CSV]
+12-04 11:00:49.643 127.0.0.1:54321       12896        main  INFO water.default: KrbStandalone extension initialized
+12-04 11:00:49.643 127.0.0.1:54321       12896        main  INFO water.default: Infogram extension initialized
+12-04 11:00:49.643 127.0.0.1:54321       12896        main  INFO water.default: Registered 2 core extensions in: 23ms
+12-04 11:00:49.643 127.0.0.1:54321       12896        main  INFO water.default: Registered H2O core extensions: [KrbStandalone, Infogram]
+12-04 11:00:49.917 127.0.0.1:54321       12896        main  INFO water.default: Registered: 284 REST APIs in: 270ms
+12-04 11:00:49.917 127.0.0.1:54321       12896        main  INFO water.default: Registered REST API extensions: [Mojo 2 pipeline extensions, Amazon S3, Algos, Infogram, AutoML, Core V3, TargetEncoder, Core V4]
+12-04 11:00:50.108 127.0.0.1:54321       12896        main  INFO water.default: Registered: 336 schemas in 187ms
+12-04 11:00:50.108 127.0.0.1:54321       12896        main  INFO water.default: H2O started in 1895ms
+12-04 11:00:50.108 127.0.0.1:54321       12896        main  INFO water.default: 
+12-04 11:00:50.109 127.0.0.1:54321       12896        main  INFO water.default: Open H2O Flow in your web browser: http://127.0.0.1:54321
+12-04 11:00:50.109 127.0.0.1:54321       12896        main  INFO water.default: 
+12-04 11:00:50.109 127.0.0.1:54321       12896        main  INFO water.default: You are running the community edition of H2O-3 OSS.
+12-04 11:00:50.109 127.0.0.1:54321       12896        main  INFO water.default: For commercial use, H2O-3 Secure is now recommended.
+12-04 11:00:50.109 127.0.0.1:54321       12896        main  INFO water.default: This includes production support, CVE fixes, multi-node scaling, model artifact extraction, and more.
+12-04 11:00:50.109 127.0.0.1:54321       12896        main  INFO water.default: See h2o.ai/h2o-3/oss-vs-secure for additional details.
+12-04 11:00:50.109 127.0.0.1:54321       12896        main  INFO water.default: Contact enterprise@h2o.ai to upgrade.
+12-04 11:00:50.456 127.0.0.1:54321       12896  0865974-18  INFO water.default: Reading byte InputStream into Frame:
+12-04 11:00:50.456 127.0.0.1:54321       12896  0865974-18  INFO water.default:     frameKey:    upload_b8b4b95387c1a20dd66819da3dde4d2a
+12-04 11:00:50.461 127.0.0.1:54321       12896  0865974-18  INFO water.default: Locking cloud to new members, because water.Lockable
+12-04 11:00:50.487 127.0.0.1:54321       12896  0865974-18  INFO water.default:     totalChunks: 1
+12-04 11:00:50.487 127.0.0.1:54321       12896  0865974-18  INFO water.default:     totalBytes:  64
+12-04 11:00:50.497 127.0.0.1:54321       12896  0865974-18  INFO water.default:     Success.
+12-04 11:00:50.508 127.0.0.1:54321       12896  0865974-17  INFO water.default: POST /3/ParseSetup, parms: {tz_adjust_to_local=False, source_frames=["upload_b8b4b95387c1a20dd66819da3dde4d2a"], single_quotes=False, check_header=1, separator=44}
+12-04 11:00:50.657 127.0.0.1:54321       12896  0865974-21  INFO water.default: POST /3/Parse, parms: {chunk_size=4194304, single_quotes=False, delete_on_done=True, parse_type=CSV, check_header=1, separator=44, escapechar=0, tz_adjust_to_local=False, column_types=["Numeric","Numeric","Numeric","Numeric"], destination_frame=Key_Frame__upload_b8b4b95387c1a20dd66819da3dde4d2a.hex, force_col_types=False, blocking=False, source_frames=["upload_b8b4b95387c1a20dd66819da3dde4d2a"], number_columns=4, column_names=["montant","anciennete","freq_24h","nuit"]}
+12-04 11:00:50.657 127.0.0.1:54321       12896  0865974-21  INFO water.default: Total file size:   64  B
+12-04 11:00:50.657 127.0.0.1:54321       12896  0865974-21  INFO water.default: Parse chunk size 4194304
+12-04 11:00:50.690 127.0.0.1:54321       12896     FJ-2-15  INFO water.default: Key upload_b8b4b95387c1a20dd66819da3dde4d2a will be parsed using method DistributedParse.
+12-04 11:00:50.727 127.0.0.1:54321       12896     FJ-1-15  INFO water.default: Parse result for Key_Frame__upload_b8b4b95387c1a20dd66819da3dde4d2a.hex (1 rows, 4 columns):
+12-04 11:00:50.739 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:       ColV2    type          min          max         mean        sigma         NAs constant cardinality
+12-04 11:00:50.739 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:     montant: numeric      8500,00      8500,00      8500,00      0,00000             constant       
+12-04 11:00:50.739 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:  anciennete: numeric      3,00000      3,00000      3,00000      0,00000             constant       
+12-04 11:00:50.739 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:    freq_24h: numeric      9,00000      9,00000      9,00000      0,00000             constant       
+12-04 11:00:50.739 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:        nuit: numeric      1,00000      1,00000      1,00000      0,00000             constant       
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default: Chunk compression summary:
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:   Chunk Type     Chunk Name       Count  Count Percentage        Size  Size Percentage
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:          C0L  Constant long           4         100,000 %      320  B        100,000 %
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default: Frame distribution summary:
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:                        Size  Number of Rows  Number of Chunks per Column  Number of Chunks
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default: 127.0.0.1:54321      320  B               1                            1                 4
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:            mean      320  B        1,000000                     1,000000          4,000000
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:             min      320  B        1,000000                     1,000000          4,000000
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:             max      320  B        1,000000                     1,000000          4,000000
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:          stddev        0  B        0,000000                     0,000000          0,000000
+12-04 11:00:50.747 127.0.0.1:54321       12896     FJ-1-15  INFO water.default:           total      320  B               1                            1                 4
+12-04 11:00:50.914 127.0.0.1:54321       12896  0865974-19  INFO water.default: GET /3/Frames/Key_Frame__upload_b8b4b95387c1a20dd66819da3dde4d2a.hex, parms: {column_count=-1, column_offset=0, row_offset=0, full_column_count=-1, row_count=10}
+12-04 11:00:50.946 127.0.0.1:54321       12896  0865974-33  INFO water.default: POST /4/Predictions/models/StackedEnsemble_AllModels_1_AutoML_1_20261204_105627/frames/Key_Frame__upload_b8b4b95387c1a20dd66819da3dde4d2a.hex, parms: {}
+12-04 11:00:50.946 127.0.0.1:54321       12896  0865974-33 ERROR water.default: 
+water.exceptions.H2OKeyNotFoundArgumentException: Object 'StackedEnsemble_AllModels_1_AutoML_1_20261204_105627' not found in function: predict for argument: model
+	at water.api.ModelMetricsHandler.predictAsync(ModelMetricsHandler.java:502)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at water.api.Handler.handle(Handler.java:60)
+	at water.api.RequestServer.serve(RequestServer.java:472)
+	at water.api.RequestServer.doGeneric(RequestServer.java:303)
+	at water.api.RequestServer.doPost(RequestServer.java:227)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:707)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:790)
+	at org.eclipse.jetty.servlet.ServletHolder.handle(ServletHolder.java:799)
+	at org.eclipse.jetty.servlet.ServletHandler.doHandle(ServletHandler.java:554)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:233)
+	at org.eclipse.jetty.server.handler.ContextHandler.doHandle(ContextHandler.java:1440)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:188)
+	at org.eclipse.jetty.servlet.ServletHandler.doScope(ServletHandler.java:505)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:186)
+	at org.eclipse.jetty.server.handler.ContextHandler.doScope(ContextHandler.java:1355)
+	at org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:141)
+	at org.eclipse.jetty.server.handler.HandlerCollection.handle(HandlerCollection.java:146)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at water.webserver.jetty9.Jetty9ServerAdapter$LoginHandler.handle(Jetty9ServerAdapter.java:130)
+	at org.eclipse.jetty.server.handler.HandlerCollection.handle(HandlerCollection.java:146)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at org.eclipse.jetty.server.Server.handle(Server.java:516)
+	at org.eclipse.jetty.server.HttpChannel.lambda$handle$1(HttpChannel.java:487)
+	at org.eclipse.jetty.server.HttpChannel.dispatch(HttpChannel.java:732)
+	at org.eclipse.jetty.server.HttpChannel.handle(HttpChannel.java:479)
+	at org.eclipse.jetty.server.HttpConnection.onFillable(HttpConnection.java:277)
+	at org.eclipse.jetty.io.AbstractConnection$ReadCallback.succeeded(AbstractConnection.java:311)
+	at org.eclipse.jetty.io.FillInterest.fillable(FillInterest.java:105)
+	at org.eclipse.jetty.io.ChannelEndPoint$1.run(ChannelEndPoint.java:104)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.runTask(EatWhatYouKill.java:338)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:315)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:173)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.run(EatWhatYouKill.java:131)
+	at org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:409)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:883)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1034)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+12-04 11:00:50.946 127.0.0.1:54321       12896  0865974-33 ERROR water.default: 
+water.exceptions.H2OKeyNotFoundArgumentException: Object 'StackedEnsemble_AllModels_1_AutoML_1_20261204_105627' not found in function: predict for argument: model
+	at water.api.ModelMetricsHandler.predictAsync(ModelMetricsHandler.java:502)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at water.api.Handler.handle(Handler.java:60)
+	at water.api.RequestServer.serve(RequestServer.java:472)
+	at water.api.RequestServer.doGeneric(RequestServer.java:303)
+	at water.api.RequestServer.doPost(RequestServer.java:227)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:707)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:790)
+	at org.eclipse.jetty.servlet.ServletHolder.handle(ServletHolder.java:799)
+	at org.eclipse.jetty.servlet.ServletHandler.doHandle(ServletHandler.java:554)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:233)
+	at org.eclipse.jetty.server.handler.ContextHandler.doHandle(ContextHandler.java:1440)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:188)
+	at org.eclipse.jetty.servlet.ServletHandler.doScope(ServletHandler.java:505)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:186)
+	at org.eclipse.jetty.server.handler.ContextHandler.doScope(ContextHandler.java:1355)
+	at org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:141)
+	at org.eclipse.jetty.server.handler.HandlerCollection.handle(HandlerCollection.java:146)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at water.webserver.jetty9.Jetty9ServerAdapter$LoginHandler.handle(Jetty9ServerAdapter.java:130)
+	at org.eclipse.jetty.server.handler.HandlerCollection.handle(HandlerCollection.java:146)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at org.eclipse.jetty.server.Server.handle(Server.java:516)
+	at org.eclipse.jetty.server.HttpChannel.lambda$handle$1(HttpChannel.java:487)
+	at org.eclipse.jetty.server.HttpChannel.dispatch(HttpChannel.java:732)
+	at org.eclipse.jetty.server.HttpChannel.handle(HttpChannel.java:479)
+	at org.eclipse.jetty.server.HttpConnection.onFillable(HttpConnection.java:277)
+	at org.eclipse.jetty.io.AbstractConnection$ReadCallback.succeeded(AbstractConnection.java:311)
+	at org.eclipse.jetty.io.FillInterest.fillable(FillInterest.java:105)
+	at org.eclipse.jetty.io.ChannelEndPoint$1.run(ChannelEndPoint.java:104)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.runTask(EatWhatYouKill.java:338)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:315)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:173)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.run(EatWhatYouKill.java:131)
+	at org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:409)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:883)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1034)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+12-04 11:00:50.950 127.0.0.1:54321       12896  0865974-33  WARN water.default: Caught exception: 
+12-04 11:00:50.950 127.0.0.1:54321       12896  0865974-33  WARN water.default: 
+12-04 11:00:50.950 127.0.0.1:54321       12896  0865974-33  WARN water.default: ERROR MESSAGE:
+12-04 11:00:50.950 127.0.0.1:54321       12896  0865974-33  WARN water.default: 
+12-04 11:00:50.950 127.0.0.1:54321       12896  0865974-33  WARN water.default: Object 'StackedEnsemble_AllModels_1_AutoML_1_20261204_105627' not found in function: predict for argument: model
+12-04 11:00:50.950 127.0.0.1:54321       12896  0865974-33  WARN water.default: 
+12-04 11:00:50.950 127.0.0.1:54321       12896  0865974-33  WARN water.default: ; Stacktrace: [water.exceptions.H2OKeyNotFoundArgumentException: Object 'StackedEnsemble_AllModels_1_AutoML_1_20261204_105627' not found in function: predict for argument: model,     water.api.ModelMetricsHandler.predictAsync(ModelMetricsHandler.java:502),     java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method),     java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77),     java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43),     java.base/java.lang.reflect.Method.invoke(Method.java:569),     water.api.Handler.handle(Handler.java:60),     water.api.RequestServer.serve(RequestServer.java:472),     water.api.RequestServer.doGeneric(RequestServer.java:303),     water.api.RequestServer.doPost(RequestServer.java:227),     javax.servlet.http.HttpServlet.service(HttpServlet.java:707),     javax.servlet.http.HttpServlet.service(HttpServlet.java:790),     org.eclipse.jetty.servlet.ServletHolder.handle(ServletHolder.java:799),     org.eclipse.jetty.servlet.ServletHandler.doHandle(ServletHandler.java:554),     org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:233),     org.eclipse.jetty.server.handler.ContextHandler.doHandle(ContextHandler.java:1440),     org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:188),     org.eclipse.jetty.servlet.ServletHandler.doScope(ServletHandler.java:505),     org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:186),     org.eclipse.jetty.server.handler.ContextHandler.doScope(ContextHandler.java:1355),     org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:141),     org.eclipse.jetty.server.handler.HandlerCollection.handle(HandlerCollection.java:146),     org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127),     water.webserver.jetty9.Jetty9ServerAdapter$LoginHandler.handle(Jetty9ServerAdapter.java:130),     org.eclipse.jetty.server.handler.HandlerCollection.handle(HandlerCollection.java:146),     org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127),     org.eclipse.jetty.server.Server.handle(Server.java:516),     org.eclipse.jetty.server.HttpChannel.lambda$handle$1(HttpChannel.java:487),     org.eclipse.jetty.server.HttpChannel.dispatch(HttpChannel.java:732),     org.eclipse.jetty.server.HttpChannel.handle(HttpChannel.java:479),     org.eclipse.jetty.server.HttpConnection.onFillable(HttpConnection.java:277),     org.eclipse.jetty.io.AbstractConnection$ReadCallback.succeeded(AbstractConnection.java:311),     org.eclipse.jetty.io.FillInterest.fillable(FillInterest.java:105),     org.eclipse.jetty.io.ChannelEndPoint$1.run(ChannelEndPoint.java:104),     org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.runTask(EatWhatYouKill.java:338),     org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:315),     org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:173),     org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.run(EatWhatYouKill.java:131),     org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:409),     org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:883),     org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1034),     java.base/java.lang.Thread.run(Thread.java:840)]; Values: {"argument":"model", "function":"predict", "name":"StackedEnsemble_AllModels_1_AutoML_1_20261204_105627"}

@@ -1,0 +1,224 @@
+Registry store URI not provided. Using backend store URI.
+[MLflow] Security middleware enabled with default settings (localhost-only). To allow connections from other hosts, use --host 0.0.0.0 and configure --allowed-hosts and --cors-allowed-origins.
+2026/12/04 10:55:54 WARNING mlflow.server: MLflow job execution requirements not met (MLflow job backend does not support Windows system.). Server will start without job execution support. Errors will be surfaced at job invocation time.
+2026/12/04 10:55:54 INFO:     Uvicorn running on http://127.0.0.1:5000 (Press CTRL+C to quit)
+2026/12/04 10:55:54 INFO:     Started parent process [2820]
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\mlflow\server\fastapi_app.py:23: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\mlflow\server\fastapi_app.py:23: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\mlflow\server\fastapi_app.py:23: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\mlflow\server\fastapi_app.py:23: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+2026/12/04 10:56:06 INFO:     Started server process [22924]
+2026/12/04 10:56:06 INFO:     Started server process [24380]
+2026/12/04 10:56:06 INFO:     Started server process [21780]
+2026/12/04 10:56:06 INFO:     Waiting for application startup.
+2026/12/04 10:56:06 INFO:     Waiting for application startup.
+2026/12/04 10:56:06 INFO:     Waiting for application startup.
+2026/12/04 10:56:06 INFO:     Started server process [25756]
+2026/12/04 10:56:06 INFO:     Waiting for application startup.
+2026/12/04 10:56:06 INFO:     Application startup complete.
+2026/12/04 10:56:06 INFO:     Application startup complete.
+2026/12/04 10:56:07 INFO:     127.0.0.1:49792 - "GET /health HTTP/1.1" 200 OK
+2026/12/04 10:56:07 INFO:     Application startup complete.
+2026/12/04 10:56:08 INFO:     Application startup complete.
+2026/12/04 10:56:52 INFO:     127.0.0.1:57756 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=tp6-automl-deploiement HTTP/1.1" 200 OK
+2026/12/04 10:56:53 INFO:     127.0.0.1:57756 - "POST /api/2.0/mlflow/runs/create HTTP/1.1" 200 OK
+2026/12/04 10:56:53 INFO:     127.0.0.1:57756 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/04 10:56:53 INFO:     127.0.0.1:57756 - "POST /api/2.0/mlflow/runs/log-metric HTTP/1.1" 200 OK
+2026/12/04 10:56:53 INFO:     127.0.0.1:57756 - "GET /api/2.0/mlflow/runs/get?run_uuid=1379c9991b07404780dd430a0d0f4b1d&run_id=1379c9991b07404780dd430a0d0f4b1d HTTP/1.1" 200 OK
+2026/12/04 10:56:53 INFO:     127.0.0.1:57756 - "POST /api/2.0/mlflow/logged-models HTTP/1.1" 200 OK
+2026/12/04 10:56:53 INFO:     127.0.0.1:57756 - "POST /api/2.0/mlflow/runs/outputs HTTP/1.1" 200 OK
+2026/12/04 10:56:53 INFO:     127.0.0.1:57756 - "GET /api/2.0/mlflow/runs/get?run_uuid=1379c9991b07404780dd430a0d0f4b1d&run_id=1379c9991b07404780dd430a0d0f4b1d HTTP/1.1" 200 OK
+2026/12/04 10:56:53 INFO:     127.0.0.1:57756 - "GET /api/2.0/mlflow/metrics/get-history?run_uuid=1379c9991b07404780dd430a0d0f4b1d&metric_key=f1&run_id=1379c9991b07404780dd430a0d0f4b1d&max_results=25000 HTTP/1.1" 200 OK
+2026/12/04 10:56:53 INFO:     127.0.0.1:57756 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/04 10:56:54 INFO:     127.0.0.1:58276 - "GET /api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "GET /api/2.0/mlflow/logged-models/m-c42f0b88e24144cc82b6a9d3963bdde1 HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/conda.yaml HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/MLmodel HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/python_env.yaml HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/requirements.txt HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/serving_input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/model.h2o/h2o.yaml HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/model.h2o/StackedEnsemble_AllModels_1_AutoML_1_20261204_105627 HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "PATCH /api/2.0/mlflow/logged-models/m-c42f0b88e24144cc82b6a9d3963bdde1 HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "POST /api/2.0/mlflow/registered-models/create HTTP/1.1" 400 Bad Request
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "POST /api/2.0/mlflow/model-versions/create HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "GET /api/2.0/mlflow/logged-models/m-c42f0b88e24144cc82b6a9d3963bdde1 HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "GET /api/2.0/mlflow/logged-models/m-c42f0b88e24144cc82b6a9d3963bdde1 HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "PATCH /api/2.0/mlflow/logged-models/m-c42f0b88e24144cc82b6a9d3963bdde1/tags HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "GET /api/2.0/mlflow/runs/get?run_uuid=1379c9991b07404780dd430a0d0f4b1d&run_id=1379c9991b07404780dd430a0d0f4b1d HTTP/1.1" 200 OK
+2026/12/04 10:57:17 INFO:     127.0.0.1:58321 - "POST /api/2.0/mlflow/runs/update HTTP/1.1" 200 OK
+2026/12/04 10:57:30 INFO:     127.0.0.1:58328 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=tp6-automl-deploiement HTTP/1.1" 200 OK
+2026/12/04 10:57:30 INFO:     127.0.0.1:58328 - "POST /api/2.0/mlflow/runs/create HTTP/1.1" 200 OK
+2026/12/04 10:57:30 INFO:     127.0.0.1:58328 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/04 10:57:30 INFO:     127.0.0.1:58328 - "POST /api/2.0/mlflow/runs/log-metric HTTP/1.1" 200 OK
+2026/12/04 10:57:30 INFO:     127.0.0.1:58328 - "GET /api/2.0/mlflow/runs/get?run_uuid=7afd61f14de34f6f9a4878da52af774e&run_id=7afd61f14de34f6f9a4878da52af774e HTTP/1.1" 200 OK
+2026/12/04 10:57:30 INFO:     127.0.0.1:58328 - "POST /api/2.0/mlflow/logged-models HTTP/1.1" 200 OK
+2026/12/04 10:57:30 INFO:     127.0.0.1:58328 - "POST /api/2.0/mlflow/runs/outputs HTTP/1.1" 200 OK
+2026/12/04 10:57:30 INFO:     127.0.0.1:58328 - "GET /api/2.0/mlflow/runs/get?run_uuid=7afd61f14de34f6f9a4878da52af774e&run_id=7afd61f14de34f6f9a4878da52af774e HTTP/1.1" 200 OK
+2026/12/04 10:57:30 INFO:     127.0.0.1:58328 - "GET /api/2.0/mlflow/metrics/get-history?run_uuid=7afd61f14de34f6f9a4878da52af774e&metric_key=f1&run_id=7afd61f14de34f6f9a4878da52af774e&max_results=25000 HTTP/1.1" 200 OK
+2026/12/04 10:57:30 INFO:     127.0.0.1:58328 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/04 10:57:31 INFO:     127.0.0.1:58330 - "GET /api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/04 10:59:37 INFO:     127.0.0.1:56392 - "GET /api/2.0/mlflow/logged-models/m-00391e2c212e49bdbfb5a623dbbf58d0 HTTP/1.1" 200 OK
+2026/12/04 10:59:37 INFO:     127.0.0.1:56392 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/conda.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:37 INFO:     127.0.0.1:56392 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:59:37 INFO:     127.0.0.1:56392 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/MLmodel HTTP/1.1" 200 OK
+2026/12/04 10:59:37 INFO:     127.0.0.1:56392 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/model.pkl HTTP/1.1" 200 OK
+2026/12/04 10:59:37 INFO:     127.0.0.1:56392 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/python_env.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:37 INFO:     127.0.0.1:56392 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/requirements.txt HTTP/1.1" 200 OK
+2026/12/04 10:59:37 INFO:     127.0.0.1:56392 - "PUT /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/serving_input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:59:37 INFO:     127.0.0.1:56392 - "PATCH /api/2.0/mlflow/logged-models/m-00391e2c212e49bdbfb5a623dbbf58d0 HTTP/1.1" 200 OK
+2026/12/04 10:59:38 INFO:     127.0.0.1:56392 - "POST /api/2.0/mlflow/registered-models/create HTTP/1.1" 400 Bad Request
+2026/12/04 10:59:38 INFO:     127.0.0.1:56392 - "POST /api/2.0/mlflow/model-versions/create HTTP/1.1" 200 OK
+2026/12/04 10:59:38 INFO:     127.0.0.1:56392 - "GET /api/2.0/mlflow/logged-models/m-00391e2c212e49bdbfb5a623dbbf58d0 HTTP/1.1" 200 OK
+2026/12/04 10:59:38 INFO:     127.0.0.1:56392 - "GET /api/2.0/mlflow/logged-models/m-00391e2c212e49bdbfb5a623dbbf58d0 HTTP/1.1" 200 OK
+2026/12/04 10:59:38 INFO:     127.0.0.1:56392 - "PATCH /api/2.0/mlflow/logged-models/m-00391e2c212e49bdbfb5a623dbbf58d0/tags HTTP/1.1" 200 OK
+2026/12/04 10:59:38 INFO:     127.0.0.1:56392 - "GET /api/2.0/mlflow/runs/get?run_uuid=7afd61f14de34f6f9a4878da52af774e&run_id=7afd61f14de34f6f9a4878da52af774e HTTP/1.1" 200 OK
+2026/12/04 10:59:38 INFO:     127.0.0.1:56392 - "POST /api/2.0/mlflow/runs/update HTTP/1.1" 200 OK
+2026/12/04 10:59:51 INFO:     127.0.0.1:56397 - "GET /api/2.0/mlflow/model-versions/search?filter=name%3D%27fraude-h2o%27&max_results=10000 HTTP/1.1" 200 OK
+2026/12/04 10:59:51 INFO:     127.0.0.1:56397 - "GET /api/2.0/mlflow/registered-models/get?name=fraude-h2o HTTP/1.1" 200 OK
+2026/12/04 10:59:51 INFO:     127.0.0.1:56397 - "POST /api/2.0/mlflow/registered-models/alias HTTP/1.1" 200 OK
+2026/12/04 10:59:51 INFO:     127.0.0.1:56397 - "GET /api/2.0/mlflow/model-versions/search?filter=name%3D%27fraude-flaml%27&max_results=10000 HTTP/1.1" 200 OK
+2026/12/04 10:59:51 INFO:     127.0.0.1:56397 - "GET /api/2.0/mlflow/registered-models/get?name=fraude-flaml HTTP/1.1" 200 OK
+2026/12/04 10:59:51 INFO:     127.0.0.1:56397 - "POST /api/2.0/mlflow/registered-models/alias HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61665 - "GET /api/2.0/mlflow/registered-models/alias?name=fraude-h2o&alias=production HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61666 - "GET /api/2.0/mlflow/registered-models/alias?name=fraude-flaml&alias=production HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61665 - "GET /api/2.0/mlflow/registered-models/get?name=fraude-h2o HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61666 - "GET /api/2.0/mlflow/registered-models/get?name=fraude-flaml HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61665 - "GET /api/2.0/mlflow/model-versions/get-download-uri?name=fraude-h2o&version=3 HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61666 - "GET /api/2.0/mlflow/model-versions/get-download-uri?name=fraude-flaml&version=3 HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61665 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-c42f0b88e24144cc82b6a9d3963bdde1%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61666 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-00391e2c212e49bdbfb5a623dbbf58d0%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61665 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-c42f0b88e24144cc82b6a9d3963bdde1%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61666 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-00391e2c212e49bdbfb5a623dbbf58d0%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61665 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-c42f0b88e24144cc82b6a9d3963bdde1%2Fartifacts%2Fmodel.h2o HTTP/1.1" 200 OK
+2026/12/04 10:59:55 INFO:     127.0.0.1:61668 - "GET /api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61666 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/conda.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61670 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/model.pkl HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61671 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/requirements.txt HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61669 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/MLmodel HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61667 - "GET /api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61674 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/serving_input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61673 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61672 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/python_env.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61665 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/requirements.txt HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/MLmodel HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61676 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/conda.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61676 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/python_env.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/model.h2o/StackedEnsemble_AllModels_1_AutoML_1_20261204_105627 HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61676 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61665 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/model.h2o/h2o.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61676 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/serving_input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61670 - "GET /api/2.0/mlflow/registered-models/alias?name=fraude-flaml&alias=production HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61670 - "GET /api/2.0/mlflow/registered-models/get?name=fraude-flaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61670 - "GET /api/2.0/mlflow/model-versions/get-download-uri?name=fraude-flaml&version=3 HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61670 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-00391e2c212e49bdbfb5a623dbbf58d0%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61670 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-00391e2c212e49bdbfb5a623dbbf58d0%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow/registered-models/alias?name=fraude-h2o&alias=production HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow/registered-models/get?name=fraude-h2o HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61670 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/MLmodel HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61672 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/python_env.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61670 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow/model-versions/get-download-uri?name=fraude-h2o&version=3 HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61670 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/serving_input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61672 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/model.pkl HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-c42f0b88e24144cc82b6a9d3963bdde1%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61670 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/conda.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61672 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/requirements.txt HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-c42f0b88e24144cc82b6a9d3963bdde1%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/conda.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-c42f0b88e24144cc82b6a9d3963bdde1%2Fartifacts%2Fmodel.h2o HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61676 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/input_example.json HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61665 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/MLmodel HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61665 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/model.h2o/StackedEnsemble_AllModels_1_AutoML_1_20261204_105627 HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61676 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/model.h2o/h2o.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/python_env.yaml HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61675 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/requirements.txt HTTP/1.1" 200 OK
+2026/12/04 10:59:56 INFO:     127.0.0.1:61676 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-c42f0b88e24144cc82b6a9d3963bdde1/artifacts/serving_input_example.json HTTP/1.1" 200 OK
+2026/12/04 11:00:14 INFO:     127.0.0.1:53401 - "GET / HTTP/1.1" 304 Not Modified
+2026/12/04 11:00:14 INFO:     127.0.0.1:61781 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/04 11:00:14 INFO:     127.0.0.1:57529 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/04 11:00:14 INFO:     127.0.0.1:61781 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/04 11:00:14 INFO:     127.0.0.1:64319 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/04 11:00:14 INFO:     127.0.0.1:61781 - "GET /ajax-api/2.0/mlflow/registered-models/search?filter=&max_results=25&order_by=name+ASC HTTP/1.1" 200 OK
+2026/12/04 11:00:15 INFO:     127.0.0.1:53401 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/04 11:00:57 INFO:     127.0.0.1:62007 - "GET /api/2.0/mlflow/registered-models/search?filter=tag.%60mlflow.prompt.is_prompt%60+%21%3D+%27true%27&max_results=100 HTTP/1.1" 200 OK
+2026/12/04 11:01:06 INFO:     127.0.0.1:62013 - "GET /api/2.0/mlflow/registered-models/get?name=fraude HTTP/1.1" 200 OK
+2026/12/04 11:01:06 INFO:     127.0.0.1:62013 - "GET /api/2.0/mlflow/model-versions/get-download-uri?name=fraude&version=1 HTTP/1.1" 200 OK
+2026/12/04 11:01:06 INFO:     127.0.0.1:62013 - "GET /api/2.0/mlflow/registered-models/get?name=fraude HTTP/1.1" 200 OK
+2026/12/04 11:01:06 INFO:     127.0.0.1:62013 - "GET /api/2.0/mlflow/model-versions/get-download-uri?name=fraude&version=1 HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow/registered-models/alias?name=fraude-flaml&alias=production HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow/registered-models/get?name=fraude-flaml HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow/model-versions/get-download-uri?name=fraude-flaml&version=3 HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-00391e2c212e49bdbfb5a623dbbf58d0%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-00391e2c212e49bdbfb5a623dbbf58d0%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62564 - "GET /api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/model.pkl HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/requirements.txt HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/conda.yaml HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/input_example.json HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/serving_input_example.json HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/python_env.yaml HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/MLmodel HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow/registered-models/alias?name=fraude-flaml&alias=production HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow/registered-models/get?name=fraude-flaml HTTP/1.1" 200 OK
+2026/12/04 11:04:33 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow/model-versions/get-download-uri?name=fraude-flaml&version=3 HTTP/1.1" 200 OK
+2026/12/04 11:04:34 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-00391e2c212e49bdbfb5a623dbbf58d0%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 11:04:34 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow-artifacts/artifacts?path=5%2Fmodels%2Fm-00391e2c212e49bdbfb5a623dbbf58d0%2Fartifacts HTTP/1.1" 200 OK
+2026/12/04 11:04:34 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/MLmodel HTTP/1.1" 200 OK
+2026/12/04 11:04:34 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/input_example.json HTTP/1.1" 200 OK
+2026/12/04 11:04:34 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/serving_input_example.json HTTP/1.1" 200 OK
+2026/12/04 11:04:34 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/python_env.yaml HTTP/1.1" 200 OK
+2026/12/04 11:04:34 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/conda.yaml HTTP/1.1" 200 OK
+2026/12/04 11:04:34 INFO:     127.0.0.1:62565 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/model.pkl HTTP/1.1" 200 OK
+2026/12/04 11:04:34 INFO:     127.0.0.1:62563 - "GET /api/2.0/mlflow-artifacts/artifacts/5/models/m-00391e2c212e49bdbfb5a623dbbf58d0/artifacts/requirements.txt HTTP/1.1" 200 OK
+2026/12/04 11:06:53 INFO:     127.0.0.1:60277 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=tp8-explicabilite HTTP/1.1" 200 OK
+2026/12/04 11:06:53 INFO:     127.0.0.1:60277 - "POST /api/2.0/mlflow/runs/create HTTP/1.1" 200 OK
+2026/12/04 11:06:53 INFO:     127.0.0.1:60277 - "GET /api/2.0/mlflow/runs/get?run_uuid=70df69e830f94cffb3404b69c72dad8e&run_id=70df69e830f94cffb3404b69c72dad8e HTTP/1.1" 200 OK
+2026/12/04 11:06:53 INFO:     127.0.0.1:60277 - "PUT /api/2.0/mlflow-artifacts/artifacts/6/70df69e830f94cffb3404b69c72dad8e/artifacts/explications/shap_global.png HTTP/1.1" 200 OK
+2026/12/04 11:06:53 INFO:     127.0.0.1:60277 - "PUT /api/2.0/mlflow-artifacts/artifacts/6/70df69e830f94cffb3404b69c72dad8e/artifacts/explications/shap_benali.png HTTP/1.1" 200 OK
+2026/12/04 11:06:54 INFO:     127.0.0.1:60277 - "PUT /api/2.0/mlflow-artifacts/artifacts/6/70df69e830f94cffb3404b69c72dad8e/artifacts/explications/shap_montant.png HTTP/1.1" 200 OK
+2026/12/04 11:06:54 INFO:     127.0.0.1:60277 - "PUT /api/2.0/mlflow-artifacts/artifacts/6/70df69e830f94cffb3404b69c72dad8e/artifacts/explications/pdp_ice.png HTTP/1.1" 200 OK
+2026/12/04 11:06:54 INFO:     127.0.0.1:60277 - "PUT /api/2.0/mlflow-artifacts/artifacts/6/70df69e830f94cffb3404b69c72dad8e/artifacts/explications/monotonie.png HTTP/1.1" 200 OK
+2026/12/04 11:06:54 INFO:     127.0.0.1:60277 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/04 11:06:54 INFO:     127.0.0.1:60277 - "PUT /api/2.0/mlflow-artifacts/artifacts/6/70df69e830f94cffb3404b69c72dad8e/artifacts/MODEL_CARD.md HTTP/1.1" 200 OK
+2026/12/04 11:06:54 INFO:     127.0.0.1:60277 - "POST /api/2.0/mlflow/runs/set-tag HTTP/1.1" 200 OK
+2026/12/04 11:06:54 INFO:     127.0.0.1:60277 - "GET /api/2.0/mlflow/runs/get?run_uuid=70df69e830f94cffb3404b69c72dad8e&run_id=70df69e830f94cffb3404b69c72dad8e HTTP/1.1" 200 OK
+2026/12/04 11:06:54 INFO:     127.0.0.1:60277 - "POST /api/2.0/mlflow/runs/update HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:63367 - "GET / HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:63367 - "GET /static-files/static/js/main.c2f5f8d4.js HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:56413 - "GET /static-files/static/css/main.b0f58ef9.css HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:63367 - "GET /static-files/TelemetryLogger.telemetry-worker.d0f8ea2c83c08b63528f.worker.js HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:56413 - "GET /static-files/favicon.ico HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:56413 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:63618 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/04 11:23:30 INFO:     127.0.0.1:56413 - "GET /static-files/static/js/4205.9e750e7b.chunk.js HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:56413 - "GET /static-files/static/js/3877.9df04fb4.chunk.js HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:63618 - "GET /static-files/static/css/5027.26533251.chunk.css HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:56413 - "GET /static-files/static/js/7340.cdf02082.chunk.js HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:63618 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:56413 - "GET /static-files/static/media/demo-tracing-screenshot.f95794fa205aa8e6c386.png HTTP/1.1" 200 OK
+2026/12/04 11:23:30 INFO:     127.0.0.1:59855 - "GET /static-files/static/js/5027.a66ffe35.chunk.js HTTP/1.1" 200 OK
+2026/12/04 11:23:31 INFO:     127.0.0.1:63367 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/04 11:23:31 INFO:     127.0.0.1:50396 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/04 11:23:31 INFO:     127.0.0.1:54492 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/04 11:23:31 INFO:     127.0.0.1:54492 - "GET /static-files/static/media/claude-code.658402b49b66f4df4aaed26cc6a88a8b.svg HTTP/1.1" 200 OK
+2026/12/04 11:23:38 INFO:     127.0.0.1:49842 - "GET / HTTP/1.1" 304 Not Modified
+2026/12/04 11:23:38 INFO:     127.0.0.1:49842 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/04 11:23:38 INFO:     127.0.0.1:49842 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/04 11:23:38 INFO:     127.0.0.1:49842 - "GET /static-files/static/js/3877.9df04fb4.chunk.js HTTP/1.1" 200 OK
+2026/12/04 11:23:38 INFO:     127.0.0.1:63838 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/04 11:23:38 INFO:     127.0.0.1:49842 - "GET /static-files/static/css/5027.26533251.chunk.css HTTP/1.1" 200 OK
+2026/12/04 11:23:38 INFO:     127.0.0.1:63838 - "GET /static-files/static/js/7340.cdf02082.chunk.js HTTP/1.1" 200 OK
+2026/12/04 11:23:38 INFO:     127.0.0.1:58740 - "GET /static-files/static/js/5027.a66ffe35.chunk.js HTTP/1.1" 200 OK
+2026/12/04 11:23:38 INFO:     127.0.0.1:60409 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/04 11:23:38 INFO:     127.0.0.1:50163 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK
+2026/12/04 11:23:39 INFO:     127.0.0.1:65370 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/04 11:29:25 INFO:     127.0.0.1:63842 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK
+2026/12/04 11:34:54 INFO:     127.0.0.1:65035 - "POST /predict HTTP/1.1" 404 Not Found
+2026/12/04 11:34:56 INFO:     127.0.0.1:65038 - "POST /predict HTTP/1.1" 404 Not Found
+2026/12/04 11:47:14 INFO:     127.0.0.1:50828 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK

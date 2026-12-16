@@ -1,0 +1,21 @@
+﻿python.exe : 2026/11/13 11:07:33 INFO mlflow.agent.hint: Load the `instrumenting-with-mlflow-tracing` skill at 
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION 
+INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\mlflow\assistant\skills\instrumenting-with-mlflow-tracing\SKILL.md 
+before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+Au caractère Ligne:1 : 333
++ ... NG='utf-8'; & .venv\Scripts\python.exe src\flaml_automl.py 2>&1 | Tee ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026/11/13 11:0...o silence this.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026/11/13 11:07:48 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires 
+exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary 
+code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: 
+https://scikit-learn.org/stable/model_persistence.html
+Successfully registered model 'fraude-flaml'.
+2026/11/13 11:08:06 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to 
+finish creation. Model name: fraude-flaml, version 1
+Created version '1' of model 'fraude-flaml'.
+modele retenu : lgbm | F1 test = 0.8359
+🏃 View run flaml-25-essais at: http://127.0.0.1:5000/#/experiments/5/runs/bc1ef93655bb4545aae3f59f791a1e29
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/5

@@ -1,0 +1,4 @@
+== point de terminaison 8100 relance : modele recharge dans le nouveau serveur H2O
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 67.8 ms
+p95     266.9 ms

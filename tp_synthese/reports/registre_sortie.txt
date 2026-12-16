@@ -1,0 +1,9 @@
+version 3 : F1 = 0.800
+version 4 : F1 = 0.789
+version 2 : F1 = 0.800
+version 1 : F1 = 0.800
+[production] version 3 répond : [0]  (réel : 0)
+--- Promotion ---
+[production] version 4 répond : [0]  (réel : 0)
+--- Retour arrière ---
+[production] version 3 répond : [0]  (réel : 0)

@@ -1,0 +1,7 @@
+pandas          # manipulation de tableaux
+openpyxl        # moteur qui permet à pandas de lire le XLSX (l'indice de l'énoncé)
+scikit-learn    # algorithmes de ML
+mlflow          # suivi des essais, registre, service
+matplotlib      # image de la matrice de confusion
+pyyaml          # lecture de params.yaml
+skops           # format de sauvegarde sklearn utilisé par MLflow récent

@@ -1,0 +1,12 @@
+== serie 1 : port 8102 (foret manuelle du TP 3, modele 'fraude' version 1)
+reponse : 200 {'predictions': [1]}
+mediane 46.4 ms
+p95     50.7 ms
+== serie 2 : port 8102 (foret manuelle du TP 3, modele 'fraude' version 1)
+reponse : 200 {'predictions': [1]}
+mediane 46.7 ms
+p95     51.0 ms
+== serie 3 : port 8102 (foret manuelle du TP 3, modele 'fraude' version 1)
+reponse : 200 {'predictions': [1]}
+mediane 46.6 ms
+p95     50.7 ms

@@ -1,0 +1,24 @@
+== serie 1 : port 8100 (H2O)
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 153.3 ms
+p95     365.1 ms
+== serie 2 : port 8100 (H2O)
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 139.2 ms
+p95     162.3 ms
+== serie 3 : port 8100 (H2O)
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 148.6 ms
+p95     345.8 ms
+== serie 4 : port 8100 (H2O, version 2 promue, serveur H2O relance)
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 67.8 ms
+p95     266.9 ms
+== serie 5 : port 8100 (H2O, version 2 promue, serveur H2O relance)
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 67.0 ms
+p95     83.6 ms
+== serie 6 : port 8100 (H2O, version 2 promue, serveur H2O relance)
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 68.3 ms
+p95     260.7 ms

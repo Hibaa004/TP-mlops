@@ -1,0 +1,12 @@
+19:12:56.781 | INFO    | Task run 'rejouer_pipeline-d46' - 'data\transactions.csv.dvc' didn't change, skipping
+19:12:56.781 | INFO    | Task run 'rejouer_pipeline-d46' - Finished in state Completed()
+19:12:56.781 | INFO    | Task run 'lire_metriques-6ec' - Finished in state Completed()
+19:12:56.802 | INFO    | Task run 'valider-04c' - F1 0.8636 >= 0.82 : modele accepte
+19:12:56.805 | INFO    | Task run 'valider-04c' - Finished in state Completed()
+19:12:57.451 | INFO    | Task run 'expliquer-7c8' - Finished in state Completed()
+19:12:57.451 | INFO    | Task run 'controler-3b5' - importances : montant 0.586, freq_24h 0.283, anciennete 0.264, nuit 0.194
+19:12:57.467 | INFO    | Task run 'controler-3b5' - explications plausibles : montant en tete (44%)
+19:12:57.467 | INFO    | Task run 'controler-3b5' - Finished in state Completed()
+19:12:57.467 | INFO    | Task run 'notifier-ea9' - NOTIFICATION equipe : nouveau modele F1=0.8636
+19:12:57.467 | INFO    | Task run 'notifier-ea9' - Finished in state Completed()
+19:12:57.956 | INFO    | Flow run 'ninja-aardvark' - Finished in state Completed()

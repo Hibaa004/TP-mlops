@@ -1,0 +1,11 @@
+19:12:08.125 | INFO    | Flow run 'provocative-penguin' - Beginning flow run 'provocative-penguin' for flow 'controle-explicabilite'
+19:12:08.125 | INFO    | Flow run 'provocative-penguin' - View at http://127.0.0.1:4200/runs/flow-run/5cc13839-2265-44e6-9629-a158a48d6638
+19:12:08.807 | INFO    | Task run 'expliquer-b76' - Finished in state Completed()
+19:12:08.825 | INFO    | Task run 'controler-c11' - importances : statut_enquete 0.754, montant 0.285, nuit 0.056, anciennete 0.046, freq_24h 0.045
+19:12:08.825 | ERROR   | Task run 'controler-c11' - Task run failed with exception: ValueError("variables non autorisees : ['statut_enquete']")
+ValueError: variables non autorisees : ['statut_enquete']
+19:12:08.840 | ERROR   | Task run 'controler-c11' - Finished in state Failed("Task run encountered an exception ValueError: variables non autorisees : ['statut_enquete']")
+19:12:09.142 | ERROR   | Flow run 'provocative-penguin' - Encountered exception during execution: ValueError("variables non autorisees : ['statut_enquete']")
+ValueError: variables non autorisees : ['statut_enquete']
+19:12:09.192 | INFO    | Flow run 'provocative-penguin' - Finished in state Failed("Flow run encountered an exception: ValueError: variables non autorisees : ['statut_enquete']")
+ValueError: variables non autorisees : ['statut_enquete']

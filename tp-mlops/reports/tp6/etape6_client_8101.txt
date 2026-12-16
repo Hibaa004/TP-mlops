@@ -1,0 +1,28 @@
+== serie 1 : port 8101 (FLAML)
+reponse : 200 {'predictions': [1]}
+mediane 29.6 ms
+p95     33.9 ms
+== serie 2 : port 8101 (FLAML)
+reponse : 200 {'predictions': [1]}
+mediane 28.9 ms
+p95     34.5 ms
+== serie 3 : port 8101 (FLAML)
+reponse : 200 {'predictions': [1]}
+mediane 30.8 ms
+p95     42.2 ms
+== serie 4 : port 8101 (FLAML)
+reponse : 200 {'predictions': [1]}
+mediane 10.8 ms
+p95     32.3 ms
+== serie 5 : port 8101 (FLAML)
+reponse : 200 {'predictions': [1]}
+mediane 9.5 ms
+p95     31.9 ms
+== serie 6 : port 8101 (FLAML)
+reponse : 200 {'predictions': [1]}
+mediane 9.3 ms
+p95     31.5 ms
+== serie 7 : port 8101 (FLAML)
+reponse : 200 {'predictions': [1]}
+mediane 10.3 ms
+p95     32.7 ms

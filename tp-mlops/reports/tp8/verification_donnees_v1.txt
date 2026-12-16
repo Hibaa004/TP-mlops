@@ -1,0 +1,5 @@
+donnees v1 : F1 foret = 0.8636
+P(fraude) Mme Benali  = 0.8899
+SHAP : {'montant': np.float64(0.3555), 'anciennete': np.float64(0.0798), 'freq_24h': np.float64(-0.0284), 'nuit': np.float64(0.3677)} base 0.1153
+arbre 3 : feuille 13 P = 0.983 seuil racine 1505.7
+3e quartile montant train : 1007.36

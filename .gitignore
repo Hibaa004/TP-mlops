@@ -1,0 +1,30 @@
+# Environnements virtuels et caches Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# MLflow : base et artefacts locaux (recréés par le serveur)
+mlflow.db
+mlartifacts/
+mlruns/
+
+# DVC : cache local (les données sont pointées par les fichiers .dvc)
+.dvc/cache/
+.dvc/tmp/
+
+# Node / Expo / Flutter (générés)
+node_modules/
+.expo/
+.dart_tool/
+build/
+**/Flutter/ephemeral/
+.idea/
+*.iml
+
+# Divers
+.claude/
+.tp-mlops-historique-git/
+~$*
+Thumbs.db
+desktop.ini

@@ -1,0 +1,35 @@
+Creating flow run for deployment 'reentrainement-fraude/hebdomadaire'...
+Created flow run 'lemon-hippogriff'.
+└── UUID: efddabad-8902-4f1f-b08a-c1bef48a6a6e
+└── Parameters: {}
+└── Job Variables: {}
+└── Scheduled start time: 2026-12-04 11:02:46 +00 (now)
+└── URL: http://127.0.0.1:4200/runs/flow-run/efddabad-8902-4f1f-b08a-c1bef48a6a6e
+● 11:02:49.469 c1bef48a6a6e prefect.flow-run.Pending * lemon-hippogriff
+●         .591 c1bef48a6a6e prefect.worker.submitted-flow-run * ProcessWorker 
+33f7fc24-cc95-4a6e-bcb8-6b5369b18f46
+●         .616 c1bef48a6a6e prefect.flow-run.Submitting * lemon-hippogriff
+●      :51.642 c1bef48a6a6e prefect.flow-run.pull-step.executed * 
+prefect.flow-run.efddabad-8902-4f1f-b08a-c1bef48a6a6e
+●      :55.662 c1bef48a6a6e prefect.flow-run.Running * lemon-hippogriff
+●         .770 c1bef48a6a6e prefect.flow-run.heartbeat * lemon-hippogriff
+●         .928 24362f001fbc prefect.task-run.Pending * rejouer_pipeline-650
+●         .931 24362f001fbc prefect.task-run.Running * rejouer_pipeline-650
+●   :03:03.973 24362f001fbc prefect.task-run.Completed * rejouer_pipeline-650
+●         .973 1bdec8a5abb1 prefect.task-run.Pending * lire_metriques-b33
+●         .981 1bdec8a5abb1 prefect.task-run.Running * lire_metriques-b33
+●         .994 1bdec8a5abb1 prefect.task-run.Completed * lire_metriques-b33
+●      :04.002 19832ae1c70b prefect.task-run.Pending * valider-96e
+●         .004 19832ae1c70b prefect.task-run.Running * valider-96e
+●         .018 19832ae1c70b prefect.task-run.Completed * valider-96e
+●         .022 23dafb97dc4b prefect.task-run.Pending * expliquer-7d5
+●         .022 23dafb97dc4b prefect.task-run.Running * expliquer-7d5
+●      :05.336 23dafb97dc4b prefect.task-run.Completed * expliquer-7d5
+●         .339 494cbee1daf3 prefect.task-run.Pending * controler-5d0
+●         .339 494cbee1daf3 prefect.task-run.Running * controler-5d0
+●         .348 494cbee1daf3 prefect.task-run.Completed * controler-5d0
+●         .351 ffc54b4b0cb9 prefect.task-run.Pending * notifier-f8c
+●         .351 ffc54b4b0cb9 prefect.task-run.Running * notifier-f8c
+●         .356 ffc54b4b0cb9 prefect.task-run.Completed * notifier-f8c
+●         .387 c1bef48a6a6e prefect.flow-run.Completed * lemon-hippogriff
+Flow run finished successfully in 'Completed'.

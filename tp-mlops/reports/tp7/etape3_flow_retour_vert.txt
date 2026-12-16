@@ -1,0 +1,26 @@
+11:42:48.610 | INFO    | Flow run 'agile-rooster' - Beginning flow run 'agile-rooster' for flow 'reentrainement-fraude'
+11:42:48.618 | INFO    | Flow run 'agile-rooster' - View at http://127.0.0.1:4200/runs/flow-run/16df34f7-ad29-4cc5-b4a7-7e6b8e91e010
+11:43:02.832 | INFO    | Task run 'rejouer_pipeline-0cf' - 'data\transactions.csv.dvc' didn't change, skipping
+Stage 'preparer' didn't change, skipping
+Stage 'entrainer' is cached - skipping run, checking out outputs
+Updating lock file 'dvc.lock'
+
+Stage 'evaluer' is cached - skipping run, checking out outputs
+Updating lock file 'dvc.lock'
+
+To track the changes with git, run:
+
+        git add dvc.lock
+
+To enable auto staging, run:
+
+        dvc config core.autostage true
+Use `dvc push` to send your updates to remote storage.
+
+11:43:02.840 | INFO    | Task run 'rejouer_pipeline-0cf' - Finished in state Completed()
+11:43:02.856 | INFO    | Task run 'lire_metriques-85c' - Finished in state Completed()
+11:43:02.877 | INFO    | Task run 'valider-253' - F1 0.8636 >= 0.82 : modele accepte
+11:43:02.883 | INFO    | Task run 'valider-253' - Finished in state Completed()
+11:43:02.901 | INFO    | Task run 'notifier-a81' - NOTIFICATION equipe : nouveau modele F1=0.8636
+11:43:02.912 | INFO    | Task run 'notifier-a81' - Finished in state Completed()
+11:43:03.630 | INFO    | Flow run 'agile-rooster' - Finished in state Completed()

@@ -1,0 +1,155 @@
+﻿python.exe : 2026/11/13 11:05:50 INFO mlflow.agent.hint: Load the `instrumenting-with-mlflow-tracing` skill at 
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION 
+INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\mlflow\assistant\skills\instrumenting-with-mlflow-tracing\SKILL.md 
+before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+Au caractère Ligne:1 : 393
++ ... NG='utf-8'; & .venv\Scripts\python.exe src\h2o_automl.py 2>&1 | Tee-O ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026/11/13 11:0...o silence this.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Checking whether there is an H2O instance running at http://127.0.0.1:54321. connected.
+--------------------------  -----------------------------
+H2O_cluster_uptime:         1 min 00 secs
+H2O_cluster_timezone:       Africa/Casablanca
+H2O_data_parsing_timezone:  UTC
+H2O_cluster_version:        3.46.0.12
+H2O_cluster_version_age:    3 months and 1 day
+H2O_cluster_name:           Hiba
+H2O_cluster_total_nodes:    1
+H2O_cluster_free_memory:    3.905 Gb
+H2O_cluster_total_cores:    12
+H2O_cluster_allowed_cores:  12
+H2O_cluster_status:         locked, healthy
+H2O_connection_url:         http://127.0.0.1:54321
+H2O_connection_proxy:       {"http": null, "https": null}
+H2O_internal_security:      False
+Python_version:             3.11.1 final
+H2O_telemetry_server:       disabled
+H2O_telemetry_client:       disabled
+--------------------------  -----------------------------
+
++------------------------------------------------------------------+
+| You are running the community edition of H2O-3 OSS.              |
+|                                                                  |
+| For commercial use, H2O-3 Secure is now recommended.             |
+| This includes production support, CVE fixes, multi-node scaling, |
+| model artifact extraction, and more.                             |
+| See h2o.ai/h2o-3/oss-vs-secure for additional details.           |
+| Contact enterprise@h2o.ai to upgrade.                            |
++------------------------------------------------------------------+
+Parse progress: |████████████████████████████████████████████████████████████████| (done) 100%
+Parse progress: |████████████████████████████████████████████████████████████████| (done) 100%
+AutoML progress: |
+12:06:07.341: AutoML: XGBoost is not available; skipping it.
+
+███████████████████████████████████████████████████████████████| (done) 100%
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION 
+INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\h2o\frame.py:1983: H2ODependencyWarning: Converting H2O frame to pandas 
+dataframe using single-thread.  For faster conversion using multi-thread, install polars and pyarrow and use it as 
+pandas_df = h2o_df.as_data_frame(use_multi_thread=True)
+
+  warnings.warn("Converting H2O frame to pandas dataframe using single-thread.  For faster conversion using"
+projet AutoML : AutoML_1_20261113_120607
+                                               model_id      auc  logloss
+   StackedEnsemble_AllModels_1_AutoML_1_20261113_120607 0.987008 0.092551
+StackedEnsemble_BestOfFamily_1_AutoML_1_20261113_120607 0.986746 0.093142
+                         GBM_1_AutoML_1_20261113_120607 0.985618 0.098490
+            GBM_grid_1_AutoML_1_20261113_120607_model_1 0.985053 0.104387
+            GBM_grid_1_AutoML_1_20261113_120607_model_2 0.984788 0.103303
+                         GBM_5_AutoML_1_20261113_120607 0.982345 0.111195
+                         GBM_2_AutoML_1_20261113_120607 0.981853 0.111569
+                         GBM_3_AutoML_1_20261113_120607 0.981419 0.114050
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION 
+INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\h2o\frame.py:1983: H2ODependencyWarning: Converting H2O frame to pandas 
+dataframe using single-thread.  For faster conversion using multi-thread, install polars and pyarrow and use it as 
+pandas_df = h2o_df.as_data_frame(use_multi_thread=True)
+
+  warnings.warn("Converting H2O frame to pandas dataframe using single-thread.  For faster conversion using"
+2026/11/13 11:06:51 INFO mlflow.tracking.fluent: Experiment with name 'tp6-automl-deploiement' does not exist. 
+Creating a new experiment.
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION 
+INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\mlflow\types\utils.py:440: UserWarning: Hint: Inferred schema contains 
+integer column(s). Integer columns in Python cannot represent missing values. If your input data contains missing 
+values at inference time, it will be encoded as floats and will cause a schema enforcement error. The best way to 
+avoid this problem is to infer the model schema based on a realistic data sample (training dataset) that includes 
+missing values. Alternatively, you can declare integer columns as doubles (float64) whenever these columns may have 
+missing values. See `Handling Integers With Missing Values 
+<https://www.mlflow.org/docs/latest/models.html#handling-integers-with-missing-values>`_ for more details.
+  warnings.warn(
+stackedensemble prediction progress: |███████████████████████████████████████████| (done) 100%
+modele retenu : StackedEnsemble_AllModels_1_AutoML_1_20261113_120607 | F1 test = 0.8623
+Parse progress: |████████████████████████████████████████████████████████████████| (done) 100%
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION 
+INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\h2o\frame.py:1983: H2ODependencyWarning: Converting H2O frame to pandas 
+dataframe using single-thread.  For faster conversion using multi-thread, install polars and pyarrow and use it as 
+pandas_df = h2o_df.as_data_frame(use_multi_thread=True)
+
+  warnings.warn("Converting H2O frame to pandas dataframe using single-thread.  For faster conversion using"
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION 
+INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\mlflow\types\utils.py:440: UserWarning: Hint: Inferred schema contains 
+integer column(s). Integer columns in Python cannot represent missing values. If your input data contains missing 
+values at inference time, it will be encoded as floats and will cause a schema enforcement error. The best way to 
+avoid this problem is to infer the model schema based on a realistic data sample (training dataset) that includes 
+missing values. Alternatively, you can declare integer columns as doubles (float64) whenever these columns may have 
+missing values. See `Handling Integers With Missing Values 
+<https://www.mlflow.org/docs/latest/models.html#handling-integers-with-missing-values>`_ for more details.
+  warnings.warn(
+stackedensemble prediction progress: |███████████████████████████████████████████| (done) 100%
+
+Downloading artifacts:   0%|          | 0/8 [00:00<?, ?it/s]
+Downloading artifacts:  12%|█▎        | 1/8 [00:00<?, ?it/s]
+Downloading artifacts:  25%|██▌       | 2/8 [00:00<00:00, 1631.71it/s]
+Downloading artifacts:  38%|███▊      | 3/8 [00:00<00:00, 2447.56it/s]
+Downloading artifacts:  50%|█████     | 4/8 [00:00<00:00, 3263.41it/s]
+Downloading artifacts:  62%|██████▎   | 5/8 [00:00<00:00, 1179.57it/s]
+Downloading artifacts:  75%|███████▌  | 6/8 [00:00<00:00, 1415.48it/s]
+Downloading artifacts:  88%|████████▊ | 7/8 [00:00<00:00, 569.75it/s] 
+Downloading artifacts: 100%|██████████| 8/8 [00:00<00:00, 598.69it/s]
+Downloading artifacts: 100%|██████████| 8/8 [00:00<00:00, 598.69it/s]
+Checking whether there is an H2O instance running at http://localhost:54321. connected.
+--------------------------  -----------------------------
+H2O_cluster_uptime:         2 mins 01 secs
+H2O_cluster_timezone:       Africa/Casablanca
+H2O_data_parsing_timezone:  UTC
+H2O_cluster_version:        3.46.0.12
+H2O_cluster_version_age:    3 months and 1 day
+H2O_cluster_name:           Hiba
+H2O_cluster_total_nodes:    1
+H2O_cluster_free_memory:    3.891 Gb
+H2O_cluster_total_cores:    12
+H2O_cluster_allowed_cores:  12
+H2O_cluster_status:         locked, healthy
+H2O_connection_url:         http://localhost:54321
+H2O_connection_proxy:       {"http": null, "https": null}
+H2O_internal_security:      False
+Python_version:             3.11.1 final
+H2O_telemetry_server:       disabled
+H2O_telemetry_client:       disabled
+--------------------------  -----------------------------
+
++------------------------------------------------------------------+
+| You are running the community edition of H2O-3 OSS.              |
+|                                                                  |
+| For commercial use, H2O-3 Secure is now recommended.             |
+| This includes production support, CVE fixes, multi-node scaling, |
+| model artifact extraction, and more.                             |
+| See h2o.ai/h2o-3/oss-vs-secure for additional details.           |
+| Contact enterprise@h2o.ai to upgrade.                            |
++------------------------------------------------------------------+
+C:\Users\Hiba\Desktop\5IASD\DEPLOIEMENT D'APPLICATION 
+INTELLIGENTES\tp-mlops\.venv\Lib\site-packages\h2o\frame.py:1983: H2ODependencyWarning: Converting H2O frame to pandas 
+dataframe using single-thread.  For faster conversion using multi-thread, install polars and pyarrow and use it as 
+pandas_df = h2o_df.as_data_frame(use_multi_thread=True)
+
+  warnings.warn("Converting H2O frame to pandas dataframe using single-thread.  For faster conversion using"
+Successfully registered model 'fraude-h2o'.
+2026/11/13 11:07:06 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to 
+finish creation. Model name: fraude-h2o, version 1
+Created version '1' of model 'fraude-h2o'.
+🏃 View run h2o-automl-10-modeles at: http://127.0.0.1:5000/#/experiments/5/runs/c9998603507b4747af385ea2d270704e
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/5
+Closing connection _sid_86a6 at exit
+H2O session _sid_86a6 closed.
+Closing connection _sid_be8e at exit
+H2O session _sid_be8e closed.

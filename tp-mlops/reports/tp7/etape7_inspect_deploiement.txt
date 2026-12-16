@@ -1,0 +1,8 @@
+    'id': '07d2bf88-e861-4a53-a9b8-5377b916fd81',
+    'name': 'hebdomadaire',
+            'id': '8cd3d87c-4cc1-4cb2-8326-d7126d5f9865',
+                'cron': '0 6 * * 1',
+                'timezone': None,
+            'active': True,
+    'work_pool_name': 'pool-tp',
+    'status': 'READY',
